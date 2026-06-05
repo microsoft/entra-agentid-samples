@@ -7,7 +7,7 @@
     "@azure/msal-react": "^2.1.0",
     "@fluentui/react-components": "^9.54.0",
     "@fluentui/react-icons": "^2.0.258",
-    "axios": "^1.7.0",
+    "axios": "^1.16.0",
     "react": "^18.3.0",
     "react-dom": "^18.3.0",
     "react-router-dom": "^6.26.0",
